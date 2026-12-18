@@ -2,7 +2,7 @@
 
 Marketing website for [waltoncorrosion.com](https://waltoncorrosion.com).
 
-Walton Corrosion Technologies is a Central Texas startup developing **Halyard™**, a bright white, high-build anti-corrosion coating for marine and industrial steel (SSPC-SP 6 commercial blast, any ambient RH, up to 80 mils DFT in a single coat).
+Walton Corrosion Technologies is a Central Texas startup developing **Halyard™**, a high-build anti-corrosion coating for marine and industrial steel (SSPC-SP 6 commercial blast, any ambient RH, up to 80 mils DFT in a single coat).
 
 ## Local preview
 
