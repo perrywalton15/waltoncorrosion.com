@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Walton Corrosion Technologies">
+  <rect width="64" height="64" rx="8" fill="#0A1C2E"/>
+  <path d="M10 40c8-10 14-10 22 0s14 10 22 0" fill="none" stroke="#D7E4EE" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M10 28c8-10 14-10 22 0s14 10 22 0" fill="none" stroke="#F7FBFF" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="18" y="46" width="28" height="4" rx="1" fill="#F7FBFF"/>
+</svg>

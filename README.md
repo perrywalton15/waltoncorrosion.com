@@ -1,2 +1,19 @@
-# waltoncorrosion.com
-Walton Corrosion Technologies marketing website (waltoncorrosion.com)
+# Walton Corrosion Technologies
+
+Marketing website for [waltoncorrosion.com](https://waltoncorrosion.com).
+
+Walton Corrosion Technologies is a Central Texas startup developing **Halyard™**, a high-build, bright white, waterborne anti-corrosion coating for marine and industrial steel.
+
+## Local preview
+
+This is a static site. From the repository root:
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Then open [http://127.0.0.1:8000](http://127.0.0.1:8000).
+
+## Contact
+
+Perry Walton · `perry.walton@waltoncorrosion.com`
