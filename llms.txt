@@ -11,7 +11,7 @@ Walton Corrosion Technologies is a Central Texas startup based in Robinson / Wac
 Halyard™ is an in-development high-build anti-corrosion coating for marine and industrial steel.
 
 - Surface preparation: SSPC-SP 6 commercial blast or lesser where appropriate
-- Application: any ambient RH
+- Application: brush or spray applied through a proprietary dual-wand spray gun; any ambient RH
 - Film build: up to 80 mils DFT in 1 coat
 - Color: custom color options
 - Location: Robinson / Waco, Texas
@@ -39,4 +39,12 @@ Halyard™ is an in-development high-build anti-corrosion coating for marine and
 
 ## Pages
 
-- [Walton Corrosion Technologies](https://waltoncorrosion.com/): Company overview, Halyard™ product facts, target markets, development status, and contact
+- [Walton Corrosion Technologies](https://waltoncorrosion.com/): Commercial homepage for Halyard™, including design facts, target markets, development status, and contact
+- [High-humidity steel coating](https://waltoncorrosion.com/all-humidity-steel-coating/): Halyard™ is being developed so marine and industrial steel can be coated at any ambient relative humidity. The aim is to keep application moving when humidity weather holds stop conventional systems.
+- [Single-coat high-build coating](https://waltoncorrosion.com/single-coat-high-build-coating/): Halyard™ is a high-build anti-corrosion coating in development for marine and industrial steel, designed for up to 80 mils DFT in a single coat. That film-build target is intended to reduce multi-coat sequences, recoat intervals, and return-to-service time.
+- [SSPC-SP 6 protective coating](https://waltoncorrosion.com/sspc-sp-6-protective-coating/): Halyard™ is designed for SSPC-SP 6 commercial blast-cleaned steel, or lesser preparation where appropriate. The coating is being developed to reduce reliance on SSPC-SP 10 near-white blast where project specifications allow.
+- [Offshore atmospheric steel coating](https://waltoncorrosion.com/offshore-atmospheric-steel-coating/): Halyard™ is being developed for marine and offshore atmospheric steel: topsides, structural steel, and coastal assets facing salt-air exposure. It is an anti-corrosion coating in development, not an antifouling coating.
+- [Tank and ballast linings](https://waltoncorrosion.com/tank-and-ballast-linings/): Halyard™ is being developed for tanks, linings, and secondary containment, and toward MIL-PRF-23236 tank and ballast performance specifications. It is not represented as qualified to that specification.
+- [Refinery maintenance recoating](https://waltoncorrosion.com/refinery-maintenance-recoating/): Halyard™ is being developed for refinery maintenance, petrochemical and industrial steel, and bridge steel where surface condition, downtime, and field handling drive coating selection.
+- [Wastewater steel tank coating](https://waltoncorrosion.com/wastewater-steel-tank-coating/): Halyard™ is being developed for water and wastewater infrastructure: steel tanks, structures, and related assets in demanding high-moisture environments that need durable corrosion protection.
+- [Specifier and procurement FAQ](https://waltoncorrosion.com/faq/): Ambient RH, SSPC-SP 6, 80 mils DFT, application method, custom colors, MIL-PRF-23236 development status, antifouling and EPA status, QPL/NAVSEA status, and sample or pilot process
