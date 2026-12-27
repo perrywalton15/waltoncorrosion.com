@@ -649,7 +649,17 @@ th {
 }
 
 .inquiry-form {
+  position: relative;
   color: var(--ink);
+}
+
+.hp-field {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
 }
 
 .form-row {
@@ -1054,6 +1064,58 @@ textarea:focus {
   margin-top: 8px;
 }
 
+.footer-legal {
+  font-size: 0.88rem;
+}
+
+.footer-legal a {
+  color: #c5d2dc;
+  text-decoration: none;
+}
+
+.footer-legal a:hover {
+  color: var(--white);
+}
+
+.error-panel,
+.legal-copy {
+  max-width: 74ch;
+}
+
+.error-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.error-links a {
+  display: block;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--navy-900);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.error-links a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.legal-copy h2 {
+  margin-top: 32px;
+}
+
+.legal-meta {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 .market a.market-link {
   color: inherit;
   text-decoration: none;
@@ -1075,7 +1137,8 @@ textarea:focus {
 @media (max-width: 960px) {
   .related-grid,
   .solution-grid,
-  .footer-grid {
+  .footer-grid,
+  .error-links {
     grid-template-columns: 1fr;
   }
 
