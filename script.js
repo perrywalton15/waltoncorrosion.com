@@ -80,6 +80,11 @@
       const inquiry = fieldValue("inquiry");
       const asset = fieldValue("asset");
       const message = fieldValue("message");
+      const honeypot = fieldValue("company-website");
+
+      if (honeypot) {
+        return;
+      }
 
       if (!name || !fromEmail || !inquiry || !message) {
         formError.hidden = false;
