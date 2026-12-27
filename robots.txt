@@ -1,0 +1,123 @@
+# robots.txt for https://waltoncorrosion.com
+#
+# This file separates three crawler roles:
+#   1. Standard web search crawlers
+#   2. AI search and user-retrieval bots (indexing, citations, and on-demand fetches)
+#   3. AI training crawlers (content collection that may be used to train models)
+#
+# Search/retrieval access and training access are independent. Allowing a
+# search or retrieval bot does not require allowing a training bot, and the
+# reverse is also true. User-triggered fetchers such as ChatGPT-User,
+# Claude-User, and Perplexity-User may ignore robots.txt because a person
+# requested the page; they are listed here so the site preference is explicit.
+
+# Default: allow crawling of the public site.
+User-agent: *
+Allow: /
+
+# ---------------------------------------------------------------------------
+# Standard search crawlers
+# These bots index pages for conventional web search results.
+# ---------------------------------------------------------------------------
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# ---------------------------------------------------------------------------
+# AI search and retrieval bots
+# These bots index or fetch pages so assistants can cite, summarize, or open
+# this site in response to a user query. They are not the training crawlers.
+# ---------------------------------------------------------------------------
+
+# OpenAI — ChatGPT search index and user-requested fetches
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic — Claude search index and user-requested fetches
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Perplexity — search index and user-requested fetches
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# DuckDuckGo AI answers
+User-agent: DuckAssistBot
+Allow: /
+
+# Mistral user-requested fetches
+User-agent: MistralAI-User
+Allow: /
+
+# ---------------------------------------------------------------------------
+# AI training crawlers
+# These bots collect content that may be used to train generative models or
+# to build public training datasets. They are listed separately from the
+# search and retrieval bots above so training access can be managed on its
+# own. Blocking a training crawler does not remove this site from Google
+# Search, Bing, ChatGPT search, Claude search, or Perplexity.
+#
+# Current preference: allow. Change Allow to Disallow for any agent below
+# if training use should be opted out later.
+# ---------------------------------------------------------------------------
+
+# OpenAI model training
+User-agent: GPTBot
+Allow: /
+
+# Anthropic model training
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Google Gemini / Vertex AI training (does not control Google Search)
+User-agent: Google-Extended
+Allow: /
+
+# Apple Intelligence training (does not control Applebot search)
+User-agent: Applebot-Extended
+Allow: /
+
+# Common Crawl public dataset, used by many model trainers
+User-agent: CCBot
+Allow: /
+
+# Other training-oriented crawlers
+User-agent: Bytespider
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+Sitemap: https://waltoncorrosion.com/sitemap.xml
