@@ -6,7 +6,7 @@ Walton Corrosion Technologies is a Central Texas startup developing **Halyard™
 
 ## Local preview
 
-This is a static site. From the repository root:
+This is a static site with clean folder routes for solution pages and the FAQ. From the repository root:
 
 ```bash
 python3 -m http.server 8000 --bind 127.0.0.1
