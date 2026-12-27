@@ -1,0 +1,42 @@
+# Walton Corrosion Technologies
+
+> Walton Corrosion Technologies is developing Halyard™, a high-build anti-corrosion coating for marine and industrial steel. Halyard™ is in development. The company is seeking sample, pilot, and field-trial partners.
+
+Base URL: https://waltoncorrosion.com/
+
+Walton Corrosion Technologies is a Central Texas startup based in Robinson / Waco, Texas. Contact: Perry Walton, `perry.walton@waltoncorrosion.com`.
+
+## Halyard™
+
+Halyard™ is an in-development high-build anti-corrosion coating for marine and industrial steel.
+
+- Surface preparation: SSPC-SP 6 commercial blast or lesser where appropriate
+- Application: any ambient RH
+- Film build: up to 80 mils DFT in 1 coat
+- Color: custom color options
+- Location: Robinson / Waco, Texas
+- Status: seeking sample, pilot, and field-trial partners
+
+## Target markets
+
+- Marine and offshore atmospheric steel
+- Tanks, linings, and secondary containment
+- Water and wastewater infrastructure
+- Bridges, industrial steel, and refineries
+
+## Development disclaimers
+
+- Halyard™ is in development. It is not a finished commercial product with completed qualification.
+- Halyard™ is not on a Qualified Products List and is not represented as NAVSEA-qualified.
+- Halyard™ is not an antifouling coating.
+- Halyard™ is not EPA pesticide-registered.
+- The coating is being developed toward commercial marine and industrial standards and MIL-PRF-23236 tank and ballast performance specifications.
+- Independent laboratory test data will be shared as it becomes available.
+
+## Contact
+
+- [Email Perry Walton](mailto:perry.walton@waltoncorrosion.com): Sample, pilot, field-trial, and procurement inquiries
+
+## Pages
+
+- [Walton Corrosion Technologies](https://waltoncorrosion.com/): Company overview, Halyard™ product facts, target markets, development status, and contact
